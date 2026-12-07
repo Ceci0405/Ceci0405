@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://ceci0405.github.io/celia-sys/"><img src="https://img.shields.io/badge/▸_CELIA--SYS-portfolio-9D7AFF?style=for-the-badge&labelColor=0B0A10" alt="Portfolio"/></a>
   <!-- ✏️ Cambia TU-USUARIO por tu usuario de LinkedIn -->
-  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/linkedin-0B0A10?style=for-the-badge&logo=linkedin&logoColor=9D7AFF" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/celia-urcola-rosel"><img src="https://img.shields.io/badge/linkedin-0B0A10?style=for-the-badge&logo=linkedin&logoColor=9D7AFF" alt="LinkedIn"/></a>
   <a href="https://github.com/Ceci0405/htb-writeups"><img src="https://img.shields.io/badge/htb_writeups-0B0A10?style=for-the-badge&logo=hackthebox&logoColor=9D7AFF" alt="HTB writeups"/></a>
 </p>
 
