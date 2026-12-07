@@ -15,7 +15,7 @@
 
 ```console
 celia@github:~$ whoami
-Celia Urcola Rosel · Picassent (Valencia)
+Celia Urcola Rosel · Valencia
 Desarrolladora full stack y junior en seguridad: entiendo las
 vulnerabilidades desde el código y desde el SIEM.
 
